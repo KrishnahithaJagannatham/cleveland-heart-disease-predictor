@@ -112,7 +112,7 @@ cleveland-heart-disease/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/cleveland-heart-disease.git
+git clone https://github.com/KrishnahithaJagannatham/cleveland-heart-disease.git
 cd cleveland-heart-disease
 ```
 
