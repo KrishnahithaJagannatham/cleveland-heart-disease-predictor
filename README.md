@@ -13,8 +13,8 @@ This project builds a **machine learning classifier** that predicts heart diseas
 ---
 
 ## 🚀 Live Demo
+https://krishnahithajagannatham-cleveland-heart-disease-p-appapp-tbuun6.streamlit.app/
 
-👉 **[Click here to try the app]([https://krishnahithajagannatham-cleveland-heart-disease-p-appapp-tbuun6.streamlit.app/))**
 
 Enter patient vitals → Get instant risk prediction with probability score.
 
